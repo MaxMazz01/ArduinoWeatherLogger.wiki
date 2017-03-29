@@ -1,0 +1,9 @@
+# Arduino Weather Logger
+
+Versions:
+
+TestLib - Just a test library, for experimenting with OOP. This is not part of the final project.
+
+Arduino Web Server - This version is written to serve an HTML page with temperature sensor data.
+
+Sensor Values to Thingspeak - This version takes sensor values (temperature) and sends it to Thingspeak. In thingspeak, the values are graphed, and are also converted to Celcius.
