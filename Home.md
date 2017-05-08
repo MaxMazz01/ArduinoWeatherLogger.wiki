@@ -8,4 +8,4 @@ Arduino Web Server - This version is written to serve an HTML page with temperat
 
 Sensor Values to Thingspeak - This version takes sensor values (temperature) and sends it to Thingspeak. In thingspeak, the values are graphed, and are also converted to Celcius
 
-AWS_Rev1 - The first full Arduino Weather Station. This version sends temperature values to Thingspeak as well as responding to HTTP requests with an HTML page including the current temperature. This version is currently untested.
+AWS_V1rev1 - The first full Arduino Weather Station. This version sends temperature values to Thingspeak as well as responding to HTTP requests with an HTML page including the current temperature. This version is currently untested.
